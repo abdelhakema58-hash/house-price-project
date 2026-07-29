@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+.hero-image-mask {
+  -webkit-mask-image: linear-gradient(to right, transparent, black 35%, black 100%);
+  mask-image: linear-gradient(to right, transparent, black 35%, black 100%);
+}
